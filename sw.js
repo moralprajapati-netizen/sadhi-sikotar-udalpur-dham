@@ -1,4 +1,4 @@
-const CACHE_NAME = "sadhi-sikotar-app-v112";
+const CACHE_NAME = "sadhi-sikotar-app-v113";
 const APP_FILES = ["./", "./index.html", "./styles.css?v=20261110m", "./app-redesign.css?v=20261226f", "./script.js?v=20261116p", "./manifest.json", "./icon.svg", "./1.png", "./covers/contact-cover.jpg?v=20261107b", "./2.png", "./copilot_20250729_095554.png", "./covers/history-cover.jpg", "./covers/temple-cover.svg", "./covers/bhajan-cover.jpg", "./covers/video-cover.jpg", "./covers/festivals-cover.jpg", "./covers/stories-cover.jpg"];
 
 self.addEventListener("install", event => {
