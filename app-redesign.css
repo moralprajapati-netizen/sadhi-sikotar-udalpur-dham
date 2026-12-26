@@ -1064,3 +1064,112 @@ button,input,select,textarea{font:inherit}
  .brand-symbol,.section-folder-icon{animation:none!important}
  *,*::before,*::after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}
 }
+
+
+/* Premium editorial finish — v20261226c */
+:root{
+ --app-ink:#302126;--app-muted:#75656a;--app-red:#651526;--app-deep:#310811;
+ --app-gold:#c6a15b;--app-cream:#f8f4ec;--app-paper:#fffefa;
+ --app-line:#e7dccb;--app-shadow:0 14px 38px rgba(49,16,25,.085);
+ --app-radius:18px;
+}
+html{font-family:"Noto Sans Gujarati","Noto Serif Gujarati",sans-serif;font-size:16px;scroll-behavior:smooth}
+body{background:#f7f5f0;color:#302126;font-family:"Noto Sans Gujarati","Noto Serif Gujarati",sans-serif;font-weight:400;line-height:1.8;letter-spacing:0}
+h1,h2,h3,.brand-text strong,.section-folder-label{font-family:"Noto Serif Gujarati",serif;letter-spacing:.005em}
+.site-header{background:rgba(49,8,17,.985);border-bottom:1px solid #b99550;box-shadow:0 5px 22px rgba(28,7,12,.14);backdrop-filter:blur(16px)}
+.header-inner{min-height:78px;gap:18px}
+.brand-symbol{border-radius:14px;background:linear-gradient(145deg,#7c2535,#3b0914);box-shadow:inset 0 0 0 1px #e0c17b,0 4px 12px #1d050b55}
+.brand-text strong{font-size:1.12rem;line-height:1.5}
+.brand-text>span{font-size:.82rem;letter-spacing:.035em}
+.main-nav{gap:5px}
+.main-nav>a,.header-sections-menu>summary{min-height:40px;display:flex;align-items:center;gap:8px;padding:8px 12px;border:1px solid transparent;border-radius:9px;color:#f9edda;font-size:.88rem;font-weight:600;white-space:nowrap;cursor:pointer}
+.main-nav>a:hover,.main-nav>a[aria-current="location"],.header-sections-menu>summary:hover,.header-sections-menu[open]>summary{background:#ffffff0d;border-color:#c6a15b66;color:#f3d99d;box-shadow:none}
+.header-sections-menu{position:relative}
+.header-sections-menu>summary{list-style:none}
+.header-sections-menu>summary::-webkit-details-marker{display:none}
+.header-sections-menu>summary span{font-size:.75em;opacity:.75}
+.header-sections-dropdown{position:absolute;z-index:180;top:calc(100% + 9px);left:0;min-width:245px;padding:8px;border:1px solid #c6a15b;border-radius:12px;background:#fffdf8;box-shadow:0 16px 36px #21070e2b}
+.header-sections-dropdown a{display:flex;align-items:center;min-height:42px;padding:9px 12px;border-radius:8px;color:#4c1724;font-size:.9rem;white-space:normal}
+.header-sections-dropdown a:hover{background:#f5ead6;color:#671629}
+.hero{min-height:610px;background-position:center 38%;background-image:linear-gradient(90deg,rgba(30,5,12,.88),rgba(49,8,17,.56) 58%,rgba(49,8,17,.18)),linear-gradient(0deg,rgba(25,4,10,.32),transparent 62%),url("./1.png")}
+.hero::before{inset:18px;border:1px solid #d9bd7c66;border-radius:20px;pointer-events:none}
+.hero h1{font-size:clamp(2.25rem,4.1vw,3.65rem);line-height:1.45;text-shadow:0 3px 18px #17040a}
+.hero-subtitle{font-size:clamp(1.1rem,1.7vw,1.4rem);line-height:1.7}
+.hero-description{font-size:1rem;line-height:1.9}
+.hero-photo{border:1px solid #d4b36e;border-radius:13px;box-shadow:0 10px 28px #17040a66,0 0 0 4px #ffffff12}
+.section{padding:76px 0}
+.section-heading{margin-bottom:34px}
+.section-heading h2{font-size:clamp(1.65rem,2.6vw,2.25rem);line-height:1.55;font-weight:700;color:#591322}
+.section-heading::after{width:54px;height:2px;background:#b89554}
+.section-heading>p{font-size:.96rem;color:#786d6c}
+#sections{background:linear-gradient(180deg,#f4eee3,#faf8f3);border-top:1px solid #eee3d2;border-bottom:1px solid #eee3d2}
+#sections .section-folder-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+#sections .section-folder-card{border:1px solid #e2d3b7;border-radius:15px;background:#fffefa;box-shadow:0 6px 20px rgba(48,20,27,.07);transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease}
+#sections .section-folder-cover{aspect-ratio:1.42/1!important}
+#sections .section-folder-cover img{filter:saturate(.92) contrast(1.03);transition:transform .45s ease}
+#sections .section-folder-label{min-height:56px;padding:10px 12px;background:#fffefa;color:#501523;font-size:1rem;font-weight:700;line-height:1.55}
+#sections .section-folder-card:hover{transform:translateY(-3px);border-color:#c6a15b;box-shadow:0 13px 30px rgba(48,20,27,.12)}
+.section-content,.temple-intro{border:1px solid #e9e0d3;border-radius:16px;background:#fffefa;box-shadow:0 8px 25px rgba(48,20,27,.045);font-size:1rem;line-height:1.95}
+.live-bhajan-card,.dynamic-content-card,.gallery-dynamic-card{border:1px solid #e9e0d3;border-radius:15px;background:#fffefa;box-shadow:0 6px 20px rgba(48,20,27,.05)}
+.btn{font-weight:700;letter-spacing:.01em;box-shadow:none;transition:transform .18s ease,background .18s ease,border-color .18s ease}
+.btn-primary{background:linear-gradient(135deg,#e8d19c,#c5a15b);color:#3c1820;border:1px solid #b28b43}
+.btn-secondary{background:#fffefa;border:1px solid #b99550;color:#5b1828}
+@media(hover:hover) and (pointer:fine){
+ #sections .section-folder-card:hover img{transform:scale(1.035)}
+}
+@media(max-width:1100px){
+ .header-inner{gap:10px}
+ .main-nav>a,.header-sections-menu>summary{padding-inline:8px;font-size:.8rem}
+ .brand-text strong{font-size:1rem}
+}
+@media(max-width:820px){
+ html{font-size:16px}
+ .site-header{position:sticky;top:0;z-index:200}
+ .header-inner{position:relative;min-height:68px!important;padding:7px 52px!important;justify-content:center!important;gap:0!important}
+ .brand{margin:auto;gap:9px}
+ .brand-symbol{flex-basis:40px;width:40px;height:40px;font-size:1.4rem}
+ .brand-text strong{font-size:1.03rem!important}
+ .brand-text>span{font-size:.77rem!important}
+ .menu-toggle{display:block;position:absolute;left:6px;top:13px;width:40px;height:40px;padding:9px;border:1px solid #c6a15b!important;border-radius:10px;background:#ffffff08!important}
+ .main-nav{display:none;position:absolute!important;top:calc(100% + 1px)!important;left:8px!important;right:8px!important;max-height:calc(100svh - 82px);overflow-y:auto!important;overscroll-behavior:contain;padding:10px!important;border:1px solid #c6a15b!important;border-radius:0 0 13px 13px!important;background:#390b16!important;box-shadow:0 15px 30px #16050aaa!important}
+ .main-nav.open{display:flex!important;flex-direction:column!important;align-items:stretch!important;gap:3px!important}
+ .main-nav>a,.header-sections-menu>summary{width:100%;min-height:44px;padding:10px 12px!important;border-radius:8px!important;font-size:.96rem!important;white-space:normal}
+ .header-sections-menu{width:100%}
+ .header-sections-dropdown{position:static;min-width:0;margin:2px 0 6px 9px;padding:5px;border:0;border-left:2px solid #c6a15b;border-radius:0;background:#ffffff0a;box-shadow:none}
+ .header-sections-dropdown a{min-height:42px;color:#f8ead4;font-size:.9rem}
+ .header-sections-dropdown a:hover{background:#ffffff12;color:#f2d99f}
+ .hero{min-height:0;padding:34px 0 28px}
+ .hero-content{width:calc(100% - 34px)!important}
+ .hero h1{font-size:clamp(1.65rem,6vw,2.35rem)!important;line-height:1.5}
+ .hero-subtitle{font-size:1.04rem}
+ .hero-description{font-size:.94rem}
+ .hero-darshan-pair{gap:10px}
+ .hero-photo{height:auto;aspect-ratio:1.12/1}
+ .section{padding:48px 0!important;scroll-margin-top:76px}
+ #sections .section-folder-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:13px!important}
+ #sections .section-folder-label{font-size:.9rem!important;min-height:50px!important}
+ .mobile-bottom-nav{z-index:210!important}
+}
+@media(max-width:520px){
+ .container,.hero-content{width:calc(100% - 24px)!important}
+ .header-inner{min-height:64px!important;padding-inline:48px!important}
+ .brand-text strong{font-size:.96rem!important}
+ .brand-text>span{font-size:.73rem!important}
+ .hero{padding:27px 0 22px}
+ .hero::before{inset:7px;border-radius:13px}
+ .hero-photo{aspect-ratio:1/1.12;border-radius:10px}
+ .hero-photo span{font-size:.76rem;line-height:1.4}
+ .section{padding:38px 0!important}
+ #sections .section-folder-grid{gap:9px!important}
+ #sections .section-folder-card{border-radius:11px!important}
+ #sections .section-folder-cover{aspect-ratio:1.08/1!important}
+ #sections .section-folder-label{min-height:48px!important;padding:7px 4px!important;font-size:.78rem!important;line-height:1.45!important}
+ .section-content,.temple-intro{padding:16px!important;font-size:.94rem!important}
+ .live-bhajan-list,.dynamic-content-list,.gallery-dynamic-grid{grid-template-columns:1fr!important;gap:12px!important}
+ .mobile-bottom-nav{left:6px!important;right:6px!important;bottom:max(5px,env(safe-area-inset-bottom))!important;min-height:60px!important}
+ .mobile-bottom-nav small{font-size:.62rem!important}
+ body{padding-bottom:80px!important}
+}
+@media(prefers-reduced-motion:reduce){
+ *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
