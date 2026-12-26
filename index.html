@@ -1078,6 +1078,22 @@ body{padding-bottom:78px}.site-header,.header-inner{min-height:65px}.header-inne
 }
 </style>
   <link rel="stylesheet" href="./app-redesign.css?v=20261226a">
+  <style id="header-sections-dropdown-v1">
+    .header-sections-menu{position:relative;color:#fff8e9}
+    .header-sections-menu>summary{display:flex;align-items:center;gap:8px;min-height:42px;padding:10px 13px;border:1px solid rgba(242,198,95,.65);border-radius:10px;color:#ffe28b;font-weight:900;cursor:pointer;list-style:none;white-space:nowrap}
+    .header-sections-menu>summary::-webkit-details-marker{display:none}
+    .header-sections-menu[open]>summary{background:rgba(242,198,95,.14);border-color:#f2c65f}
+    .header-sections-dropdown{position:absolute;z-index:1200;top:calc(100% + 8px);left:0;display:grid;grid-template-columns:1fr;min-width:220px;padding:8px;border:1px solid #e8bd5a;border-radius:13px;background:linear-gradient(145deg,#5b0b18,#32050d);box-shadow:0 12px 28px #160207aa}
+    .main-nav .header-sections-dropdown a{display:flex;align-items:center;min-height:42px;padding:9px 12px;border-radius:8px;color:#fff3d4;text-decoration:none;white-space:normal}
+    .main-nav .header-sections-dropdown a:hover,.main-nav .header-sections-dropdown a:focus-visible{color:#ffe28b;background:#ffffff14}
+    @media(max-width:820px){
+      .header-sections-menu{width:100%}
+      .header-sections-menu>summary{min-height:46px;padding:10px 14px;border:0;border-radius:7px;background:#ffffff0b;color:#ffe28b}
+      .header-sections-menu[open]>summary{border:1px solid #d9ad55}
+      .header-sections-dropdown{position:static;min-width:0;margin:5px 0 7px 12px;padding:5px 7px;border:1px solid #9b672d;border-radius:10px;background:#3b0710;box-shadow:inset 0 1px 8px #16020766}
+      .main-nav .header-sections-dropdown a{min-height:40px;padding:8px 12px;font-size:.94rem}
+    }
+  </style>
 </head>
 
 <body>
@@ -1107,14 +1123,19 @@ body{padding-bottom:78px}.site-header,.header-inner{min-height:65px}.header-inne
 
       <nav class="main-nav" id="mainNav" aria-label="મુખ્ય મેનૂ">
         <a href="#home">મુખ્ય પૃષ્ઠ</a>
-        <a href="#history">ધામનો પરિચય</a>
-        <a href="#temple">મંદિર વિશે</a>
-        <a href="#stories">ધાર્મિક કથાઓ</a>
-        <a href="#gallery">દર્શન ગેલેરી</a>
-        <a href="#festivals">પર્વ અને ઉત્સવ</a>
-        <a href="#bhajan">ભજન અને આરતી</a>
-        <a href="#video">લાઇવ દર્શન અને વિડિયો</a>
-        <a href="#panchang">પંચાંગ</a>
+        <details class="header-sections-menu">
+          <summary>વિભાગો <span aria-hidden="true">⌄</span></summary>
+          <div class="header-sections-dropdown">
+            <a href="#history">ધામનો પરિચય</a>
+            <a href="#temple">મંદિર વિશે</a>
+            <a href="#bhajan">ભજન અને આરતી</a>
+            <a href="#video">લાઇવ વિડિયો અને ફોટો</a>
+            <a href="#festivals">પર્વ અને ઉત્સવ</a>
+            <a href="#stories">ધાર્મિક કથા</a>
+            <a href="#panchang">ગુજરાતી પંચાંગ</a>
+            <a href="#gallery">દર્શન ગેલેરી</a>
+          </div>
+        </details>
         <a href="#map">મેપ</a>
         <a href="#contact">સંપર્ક કરો</a>
       </nav>
