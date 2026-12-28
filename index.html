@@ -1588,6 +1588,48 @@ body{background:var(--dham-ivory)!important;color:var(--dham-ink)!important}
 @media(max-width:360px){#sections.reference-sections .reference-card{min-height:136px!important}.reference-card-photo{width:94px!important}}
 </style>
 
+
+<style id="dham-photo-buttons-final-fix">
+/* Mobile photo buttons: show the complete temple artwork and keep Gujarati labels outside the image. */
+#sections.reference-sections{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;align-items:stretch!important;overflow:visible!important}
+#sections.reference-sections .reference-card{
+ box-sizing:border-box!important;display:flex!important;flex-direction:column!important;
+ align-items:center!important;justify-content:flex-start!important;gap:10px!important;
+ width:100%!important;height:auto!important;min-width:0!important;min-height:0!important;
+ padding:12px 10px 14px!important;overflow:visible!important;
+}
+#sections.reference-sections .reference-card-photo{
+ box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;
+ flex:0 0 auto!important;width:min(100%,150px)!important;height:128px!important;aspect-ratio:auto!important;
+ padding:5px!important;overflow:hidden!important;border-radius:48% 48% 16px 16px!important;
+ background:linear-gradient(145deg,#fffdf7,#f2e3c4)!important;
+}
+#sections.reference-sections .reference-card-photo img{
+ display:block!important;width:100%!important;height:100%!important;max-width:100%!important;max-height:100%!important;
+ object-fit:contain!important;object-position:center center!important;border-radius:inherit!important;
+}
+#sections.reference-sections .reference-card strong{
+ display:block!important;position:static!important;flex:0 0 auto!important;
+ width:100%!important;max-width:100%!important;height:auto!important;min-height:2.7em!important;
+ margin:0!important;padding:2px 3px!important;overflow:visible!important;clip:auto!important;
+ white-space:normal!important;overflow-wrap:anywhere!important;word-break:normal!important;
+ color:#762536!important;font-size:1rem!important;font-weight:850!important;
+ line-height:1.45!important;text-align:center!important;
+}
+@media(max-width:700px){
+ #sections.reference-sections{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:12px!important;width:calc(100% - 18px)!important;margin:16px auto 0!important}
+ #sections.reference-sections .reference-card{min-height:166px!important;padding:10px 8px 12px!important;gap:8px!important;border-radius:17px!important}
+ #sections.reference-sections .reference-card-photo{width:min(100%,116px)!important;height:104px!important;padding:4px!important}
+ #sections.reference-sections .reference-card strong{min-height:2.8em!important;font-size:clamp(.78rem,3.35vw,.94rem)!important;line-height:1.45!important}
+}
+@media(max-width:360px){
+ #sections.reference-sections{gap:9px!important;width:calc(100% - 14px)!important}
+ #sections.reference-sections .reference-card{padding:9px 6px 11px!important;min-height:160px!important}
+ #sections.reference-sections .reference-card-photo{width:100px!important;height:94px!important}
+ #sections.reference-sections .reference-card strong{font-size:.78rem!important}
+}
+</style>
+
 </head>
 
 <body>
