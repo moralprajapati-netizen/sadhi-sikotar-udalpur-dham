@@ -1330,128 +1330,144 @@ body{background:var(--ui-cream)!important;color:var(--ui-ink)!important}
 @media(prefers-reduced-motion:reduce){.home-primary-action,.home-secondary-action,.home-directory-card,.home-card-image img{transition:none!important}}
 </style>
 
+<style id="reference-sample-design">
+:root{--ref-maroon:#8b1e2b;--ref-deep:#641421;--ref-gold:#d9aa4d;--ref-cream:#fff8e9;--ref-ink:#64202a}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:#fffaf0!important;color:var(--ref-ink)!important;padding-bottom:92px!important}
+.site-header.reference-header{position:sticky!important;top:0!important;z-index:1000!important;background:linear-gradient(180deg,#fffaf0,#f8ebd1)!important;border-bottom:2px solid #d9b66d!important;box-shadow:0 3px 14px rgba(90,45,20,.1)!important}
+.reference-header .header-inner{width:min(1200px,calc(100% - 28px))!important;min-height:88px!important;display:flex!important;align-items:center!important;justify-content:space-between!important;gap:14px!important}
+.reference-brand{display:flex!important;align-items:center!important;gap:13px!important;text-decoration:none!important}
+.reference-temple-mark{width:66px!important;height:58px!important;flex:0 0 66px!important;border:0!important;border-radius:0!important;background:transparent!important;color:#a8792f!important;box-shadow:none!important}
+.reference-temple-mark svg{width:100%!important;height:100%!important;fill:none!important;stroke:currentColor!important;stroke-width:2!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.reference-brand .brand-text{display:flex!important;flex-direction:column!important;align-items:center!important;gap:0!important}
+.reference-brand .brand-text strong{font-size:clamp(1.25rem,2.4vw,2rem)!important;color:#8a1c2a!important;line-height:1.2!important;font-weight:950!important}
+.reference-brand .brand-text>span{font-size:clamp(.85rem,1.4vw,1.08rem)!important;color:#a17a3c!important;font-weight:850!important;letter-spacing:.04em}
+.reference-menu-toggle{display:flex!important;width:52px!important;height:48px!important;flex-direction:column!important;justify-content:center!important;align-items:center!important;gap:5px!important;border:2px solid #d7ad59!important;border-radius:13px!important;background:linear-gradient(145deg,#9a2331,#701522)!important;box-shadow:0 3px 8px rgba(80,20,30,.18)!important}
+.reference-menu-toggle span{display:block!important;width:23px!important;height:2.5px!important;background:#fff5df!important;border-radius:4px!important}
+.reference-main-nav{display:none!important;position:absolute!important;top:calc(100% + 7px)!important;right:max(14px,calc((100vw - 1200px)/2))!important;left:auto!important;width:min(330px,calc(100vw - 28px))!important;max-height:calc(100vh - 120px)!important;overflow:auto!important;flex-direction:column!important;align-items:stretch!important;gap:3px!important;padding:12px!important;border:1px solid #d8b66d!important;border-radius:16px!important;background:#fffaf0!important;box-shadow:0 14px 34px rgba(50,20,20,.2)!important}
+.reference-main-nav.open{display:flex!important}
+.reference-main-nav>a,.reference-main-nav summary{display:flex!important;align-items:center!important;justify-content:space-between!important;padding:11px 13px!important;border-radius:9px!important;color:#76202d!important;font-weight:850!important;text-decoration:none!important}
+.reference-main-nav>a:hover,.reference-main-nav summary:hover{background:#f8ecd5!important}
+.reference-main-nav .header-sections-dropdown{position:static!important;display:flex!important;flex-direction:column!important;padding:4px 8px 8px 18px!important;border:0!important;background:transparent!important;box-shadow:none!important}
+.reference-main-nav .header-sections-dropdown a{padding:8px!important;color:#77513b!important;text-decoration:none!important}
+.reference-home{width:min(1200px,calc(100% - 28px));margin:18px auto 34px}
+.reference-hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.18fr) minmax(0,1fr);align-items:stretch;min-height:260px;overflow:hidden;border:3px solid #e5bf69;border-radius:24px;background:radial-gradient(ellipse at 50% 40%,#fff 0%,#fdf2d9 55%,#f1dfb8 100%);box-shadow:0 8px 22px rgba(88,48,20,.13)}
+.reference-hero:before{content:"";position:absolute;inset:7px;z-index:2;pointer-events:none;border:1px solid rgba(198,151,66,.5);border-radius:17px}
+.reference-hero-image{position:relative;min-width:0;min-height:260px;overflow:hidden}
+.reference-hero-image img{display:block;width:100%;height:100%;min-height:260px;object-fit:cover}
+.reference-hero-temple img{object-position:center}
+.reference-hero-mataji img{object-position:center 25%}
+.reference-hero-copy{z-index:3;display:flex;flex-direction:column;justify-content:center;align-items:center;gap:8px;padding:18px 4px;text-align:center;background:linear-gradient(90deg,rgba(255,249,232,.55),rgba(255,255,255,.92) 22%,rgba(255,255,255,.92) 78%,rgba(255,249,232,.55))}
+.reference-jay{font-size:clamp(1.2rem,2.2vw,1.8rem);font-weight:950;color:#b72b30}
+.reference-hero-copy h1{margin:0!important;color:#8b1e2b!important;font-size:clamp(1.35rem,3vw,2.55rem)!important;line-height:1.35!important;font-weight:950!important;text-shadow:none!important}
+.reference-flourish{color:#c79b4a;font-size:clamp(.8rem,1.7vw,1.2rem);white-space:nowrap;letter-spacing:.04em}
+.reference-hero-copy p{margin:0!important;color:#875b2d!important;font-size:clamp(1rem,1.7vw,1.3rem)!important;font-weight:900!important}
+.reference-sections{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:14px!important;margin:20px 4px 0!important}
+.reference-card{display:flex!important;min-width:0!important;min-height:150px!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:13px 8px!important;border:1.5px solid #e3bd6c!important;border-radius:19px!important;background:linear-gradient(150deg,#fffdf7,#fff3db)!important;box-shadow:0 4px 12px rgba(93,52,24,.1)!important;color:#8b1e2b!important;text-align:center!important;text-decoration:none!important;transition:transform .22s ease,box-shadow .22s ease,border-color .22s ease!important}
+.reference-card:hover{transform:translateY(-3px)!important;border-color:#c9953e!important;box-shadow:0 9px 20px rgba(93,52,24,.16)!important}
+.reference-card-icon{display:grid!important;place-items:center!important;width:62px!important;height:58px!important;border:2px solid #e7c56e!important;border-radius:17px 17px 12px 12px!important;background:linear-gradient(145deg,#a12a38,#711522)!important;color:#fff4d8!important;box-shadow:0 3px 7px rgba(90,20,30,.18)!important}
+.reference-card-icon svg{width:34px!important;height:34px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.reference-card strong{font-size:clamp(.9rem,1.4vw,1.15rem)!important;line-height:1.35!important;font-weight:950!important;color:#8b1e2b!important}
+.mobile-bottom-nav.reference-bottom-nav{position:fixed!important;z-index:999!important;left:50%!important;right:auto!important;bottom:max(8px,env(safe-area-inset-bottom))!important;transform:translateX(-50%)!important;display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:0!important;width:min(560px,calc(100vw - 24px))!important;min-height:72px!important;padding:7px 5px!important;border:2px solid #d9b15b!important;border-radius:19px!important;background:linear-gradient(110deg,#741522,#9a2634 50%,#741522)!important;box-shadow:0 6px 24px rgba(65,14,24,.25)!important}
+.reference-bottom-nav a{display:flex!important;min-width:0!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;gap:3px!important;border-right:1px solid rgba(255,226,160,.45)!important;color:#fff0d0!important;text-decoration:none!important}
+.reference-bottom-nav a:last-child{border-right:0!important}
+.reference-bottom-nav a svg{width:23px!important;height:23px!important;fill:none!important;stroke:currentColor!important;stroke-width:1.8!important;stroke-linecap:round!important;stroke-linejoin:round!important}
+.reference-bottom-nav a small{font-size:clamp(.64rem,1.7vw,.78rem)!important;color:inherit!important;font-weight:850!important;white-space:nowrap!important}
+.reference-bottom-nav a.is-active{color:#ffe28c!important;background:rgba(255,255,255,.08)!important}
+@media(min-width:900px){.reference-home{margin-top:24px}.reference-hero{min-height:300px}.reference-hero-image,.reference-hero-image img{min-height:300px}.reference-sections{gap:18px!important;margin-top:24px!important}.reference-card{min-height:172px!important}.reference-card-icon{width:70px!important;height:66px!important}.reference-card-icon svg{width:38px!important;height:38px!important}}
+@media(max-width:600px){
+ body{padding-bottom:88px!important}
+ .reference-header .header-inner{min-height:70px!important;width:calc(100% - 20px)!important}
+ .reference-temple-mark{width:48px!important;height:46px!important;flex-basis:48px!important}
+ .reference-brand{gap:7px!important}
+ .reference-brand .brand-text strong{font-size:1.08rem!important}
+ .reference-brand .brand-text>span{font-size:.78rem!important}
+ .reference-menu-toggle{width:44px!important;height:42px!important;border-radius:11px!important}
+ .reference-home{width:calc(100% - 16px)!important;margin:10px auto 25px!important}
+ .reference-hero{grid-template-columns:minmax(0,.82fr) minmax(0,1.25fr) minmax(0,.82fr)!important;min-height:190px!important;border-width:2px!important;border-radius:16px!important}
+ .reference-hero-image,.reference-hero-image img{min-height:190px!important}
+ .reference-hero-copy{gap:5px!important;padding:8px 1px!important}
+ .reference-jay{font-size:1rem!important}
+ .reference-hero-copy h1{font-size:clamp(.92rem,3.8vw,1.28rem)!important;line-height:1.35!important}
+ .reference-flourish{font-size:.66rem!important;letter-spacing:0!important}
+ .reference-hero-copy p{font-size:.8rem!important}
+ .reference-sections{gap:8px!important;margin:12px 0 0!important;grid-template-columns:repeat(3,minmax(0,1fr))!important}
+ .reference-card{min-height:112px!important;padding:8px 3px!important;gap:6px!important;border-radius:13px!important}
+ .reference-card-icon{width:43px!important;height:42px!important;border-radius:12px!important}
+ .reference-card-icon svg{width:25px!important;height:25px!important}
+ .reference-card strong{font-size:clamp(.67rem,2.6vw,.82rem)!important;line-height:1.3!important}
+ .reference-bottom-nav{min-height:62px!important;width:calc(100vw - 14px)!important;padding:5px 3px!important;border-radius:15px!important}
+ .reference-bottom-nav a svg{width:20px!important;height:20px!important}
+ .reference-bottom-nav a small{font-size:.62rem!important}
+}
+@media(max-width:360px){.reference-hero{min-height:168px!important}.reference-hero-image,.reference-hero-image img{min-height:168px!important}.reference-jay{font-size:.84rem!important}.reference-hero-copy h1{font-size:.83rem!important}.reference-flourish{font-size:.56rem!important}.reference-card{min-height:102px!important}.reference-card strong{font-size:.63rem!important}}
+@media(prefers-reduced-motion:reduce){.reference-card{transition:none!important}}
+</style>
 </head>
 
 <body>
   <a class="skip-link" href="#main-content">મુખ્ય માહિતી પર જાઓ</a>
-  <header class="site-header">
+  <header class="site-header reference-header">
     <div class="container header-inner">
-      <a class="brand" href="#home" aria-label="મુખ્ય પૃષ્ઠ">
-        <span class="brand-symbol" aria-hidden="true"><svg viewBox="0 0 48 48" focusable="false"><path d="M7 23 24 8l17 15v17H7z"/><path d="M17 40V26h14v14M4 23h40M12 19h24M20 18v-5h8v5"/></svg></span>
-        <span class="brand-text">
-          <strong>સધી સિકોતર માતાજી</strong>
-          <span>ઉદલપુરધામ</span>
+      <a class="brand reference-brand" href="#home" aria-label="મુખ્ય પૃષ્ઠ">
+        <span class="brand-symbol reference-temple-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" focusable="false"><path d="M8 53h48M13 53V31h38v22M18 31 32 12l14 19M23 31v-8h18v8M27 53V39h10v14M8 31h48M14 25l18-18 18 18M26 22h12"/></svg>
         </span>
+        <span class="brand-text"><strong>સધી સિકોતર</strong><span>ઉદલપુરધામ</span></span>
       </a>
-
-      <button
-        class="menu-toggle"
-        id="menuToggle"
-        type="button"
-        aria-label="મેનૂ ખોલો"
-        aria-controls="mainNav"
-        aria-expanded="false"
-      >
-        <span></span>
-        <span></span>
-        <span></span>
+      <button class="menu-toggle reference-menu-toggle" id="menuToggle" type="button" aria-label="મેનૂ ખોલો" aria-controls="mainNav" aria-expanded="false">
+        <span></span><span></span><span></span>
       </button>
-
-      <nav class="main-nav" id="mainNav" aria-label="મુખ્ય મેનૂ">
+      <nav class="main-nav reference-main-nav" id="mainNav" aria-label="મુખ્ય મેનૂ">
         <a href="#home">મુખ્ય પૃષ્ઠ</a>
-        <details class="header-sections-menu">
-          <summary>મંદિર વિશે <span aria-hidden="true">⌄</span></summary>
-          <div class="header-sections-dropdown">
-            <a href="#temple">મંદિરનો પરિચય</a>
-            <a href="#history">ધામનો ઇતિહાસ અને પરિચય</a>
-            <a href="#stories">ધાર્મિક કથાઓ</a>
-          </div>
-        </details>
-        <details class="header-sections-menu">
-          <summary>ભક્તિ અને દર્શન <span aria-hidden="true">⌄</span></summary>
-          <div class="header-sections-dropdown">
-            <a href="#bhajan">ભજન અને આરતી</a>
-            <a href="#video">લાઇવ દર્શન અને વિડિયો</a>
-            <a href="#gallery">દર્શન ગેલેરી</a>
-          </div>
-        </details>
-        <details class="header-sections-menu">
-          <summary>પર્વ અને પંચાંગ <span aria-hidden="true">⌄</span></summary>
-          <div class="header-sections-dropdown">
-            <a href="#festivals">પર્વ અને ઉત્સવ</a>
-            <a href="#panchang">ગુજરાતી પંચાંગ અને ચોઘડિયા</a>
-          </div>
-        </details>
-        <a href="#map">મેપ</a>
-        <a href="#contact">સંપર્ક</a>
+        <details class="header-sections-menu"><summary>મંદિર વિશે <span aria-hidden="true">⌄</span></summary><div class="header-sections-dropdown"><a href="#temple">મંદિરનો પરિચય</a><a href="#history">ધામનો ઇતિહાસ અને પરિચય</a><a href="#stories">ધાર્મિક કથાઓ</a></div></details>
+        <details class="header-sections-menu"><summary>ભક્તિ અને દર્શન <span aria-hidden="true">⌄</span></summary><div class="header-sections-dropdown"><a href="#bhajan">ભજન અને આરતી</a><a href="#video">લાઇવ દર્શન અને વિડિયો</a><a href="#gallery">દર્શન ગેલેરી</a></div></details>
+        <details class="header-sections-menu"><summary>પર્વ અને પંચાંગ <span aria-hidden="true">⌄</span></summary><div class="header-sections-dropdown"><a href="#festivals">પર્વ અને ઉત્સવ</a><a href="#panchang">ગુજરાતી પંચાંગ અને ચોઘડિયા</a></div></details>
+        <a href="#map">મેપ</a><a href="#contact">સંપર્ક</a>
       </nav>
     </div>
   </header>
 
   <main id="main-content" tabindex="-1">
-    <!-- નવી હોમ ડિઝાઇન: split hero + editorial navigation -->
-    <section class="home-showcase" id="home">
-      <div class="home-showcase-inner">
-        <div class="home-copy">
-          <span class="home-overline"><i></i> ઉદલપુરધામ • પાવન દર્શન</span>
-          <p class="home-invocation">ૐ જય માતાજી ૐ</p>
-          <h1>સધી સિકોતર<br><em>માતાજી</em></h1>
-          <p class="home-dham-name">ઉદલપુરધામ</p>
-          <p class="home-welcome">શ્રદ્ધા, શક્તિ અને ભક્તિનું પવિત્ર ધામ. માતાજીનાં દર્શન અને ધામની માહિતીમાં આપનું હાર્દિક સ્વાગત છે.</p>
-          <div class="home-actions">
-            <a class="home-primary-action" href="#gallery">માતાજીનાં દર્શન <span>↗</span></a>
-            <a class="home-secondary-action" href="#temple">ધામ વિશે જાણો</a>
-          </div>
-          <div class="home-blessing"><span>✦</span> માતાજીની કૃપા સૌ પર બની રહે <span>✦</span></div>
+    <!-- હોમપેજ: વપરાશકર્તાએ આપેલા પરંપરાગત લાઇટ નમૂના પ્રમાણે -->
+    <section class="reference-home" id="home">
+      <div class="reference-hero" aria-label="સધી સિકોતર માતાજી અને ઉદલપુરધામ">
+        <div class="reference-hero-image reference-hero-temple"><img src="./2.png" alt="ઉદલપુરધામનું મંદિર" fetchpriority="high"></div>
+        <div class="reference-hero-copy">
+          <span class="reference-jay">જય શ્રી</span>
+          <h1>સધી સિકોતર માતા</h1>
+          <span class="reference-flourish" aria-hidden="true">✦ ━━━━━ ❀ ━━━━━ ✦</span>
+          <p>ઉદલપુરધામ</p>
         </div>
-        <div class="home-visual" aria-label="માતાજી અને ઉદલપુરધામનાં દર્શન">
-          <div class="home-visual-frame">
-            <img class="home-main-photo" src="./1.png" alt="સધી સિકોતર માતાજીનાં પાવન દર્શન" fetchpriority="high">
-            <div class="home-photo-caption"><span>॥ જય શ્રી સધી સિકોતર માતા ॥</span><small>માતાજીનાં પાવન દર્શન</small></div>
-          </div>
-          <a class="home-temple-inset" href="#temple">
-            <img src="./2.png" alt="ઉદલપુરધામનું મંદિર">
-            <span><small>પવિત્ર સ્થાન</small><strong>ઉદલપુરધામ</strong></span>
-            <b aria-hidden="true">↗</b>
-          </a>
-          <span class="home-ornament home-ornament-one" aria-hidden="true">✺</span>
-          <span class="home-ornament home-ornament-two" aria-hidden="true">✧</span>
-        </div>
+        <div class="reference-hero-image reference-hero-mataji"><img src="./1.png" alt="સધી સિકોતર માતાજીનાં પાવન દર્શન"></div>
       </div>
-    </section>
 
-    <section class="home-directory" id="sections">
-      <div class="home-directory-head">
-        <div><span class="home-section-eyebrow">ધામની માહિતી અને ભક્તિ</span><h2>ઉદલપુરધામમાં આપનું સ્વાગત છે</h2></div>
-        <p>તમારી પસંદગીનો વિભાગ ખોલો</p>
-      </div>
-      <div class="home-directory-grid" aria-label="ધામના મુખ્ય વિભાગો">
-        <a class="section-folder-card home-directory-card folder-history" href="#history" aria-label="ધામનો પરિચય ખોલો">
-          <span class="home-card-image"><img src="./covers/history-cover.jpg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>01 · પરિચય</small><strong>ધામનો પરિચય</strong><span>ઉદલપુરધામની ઓળખ અને મહિમા</span></span><b class="home-card-arrow">↗</b>
+      <section class="reference-sections" id="sections" aria-label="મુખ્ય વિભાગો">
+        <a class="reference-card" href="#temple">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20V10h14v10M3 10 12 3l9 7M9 20v-6h6v6M8 10V7h8v3"/></svg></span>
+          <strong>મંદિર વિશે</strong>
         </a>
-        <a class="section-folder-card home-directory-card folder-temple" href="#temple" aria-label="મંદિર વિશે ખોલો">
-          <span class="home-card-image"><img src="./covers/temple-cover.svg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>02 · મંદિર</small><strong>મંદિર વિશે</strong><span>મંદિરનો પરિચય અને પાવન સ્થાન</span></span><b class="home-card-arrow">↗</b>
+        <a class="reference-card" href="#bhajan">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13M9 8l11-2M6 21a3 3 0 1 0 0-6 3 3 0 0 0 0 6Zm11-2a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg></span>
+          <strong>ભક્તિ અને દર્શન</strong>
         </a>
-        <a class="section-folder-card home-directory-card folder-bhajan" href="#bhajan" aria-label="ભજન અને આરતી ખોલો">
-          <span class="home-card-image"><img src="./covers/bhajan-cover.jpg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>03 · ભક્તિ સંગીત</small><strong>ભજન અને આરતી</strong><span>માતાજીની ભક્તિમાં જોડાઓ</span></span><b class="home-card-arrow">↗</b>
+        <a class="reference-card" href="#panchang">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M7 3v4m10-4v4M3 10h18M7 14h2m3 0h2m3 0h1m-11 4h2m3 0h2"/></svg></span>
+          <strong>પર્વ અને પંચાંગ</strong>
         </a>
-        <a class="section-folder-card home-directory-card folder-media" href="#video" aria-label="લાઇવ વિડિયો અને ફોટો ખોલો">
-          <span class="home-card-image"><img src="./covers/video-cover.jpg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>04 · દર્શન</small><strong>લાઇવ વિડિયો અને ફોટો</strong><span>દર્શન અને ભક્તિના દૃશ્યો</span></span><b class="home-card-arrow">↗</b>
+        <a class="reference-card" href="#map">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+          <strong>મેપ · સંપર્ક</strong>
         </a>
-        <a class="section-folder-card home-directory-card folder-festivals" href="#festivals" aria-label="પર્વ અને ઉત્સવ ખોલો">
-          <span class="home-card-image"><img src="./covers/festivals-cover.jpg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>05 · આયોજન</small><strong>પર્વ અને ઉત્સવ</strong><span>ધાર્મિક પર્વોની માહિતી</span></span><b class="home-card-arrow">↗</b>
+        <a class="reference-card" href="#gallery">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg></span>
+          <strong>ગેલેરી</strong>
         </a>
-        <a class="section-folder-card home-directory-card folder-stories" href="#stories" aria-label="ધાર્મિક કથા ખોલો">
-          <span class="home-card-image"><img src="./covers/stories-cover.jpg" alt="" loading="lazy"></span>
-          <span class="home-card-copy"><small>06 · કથા</small><strong>ધાર્મિક કથા</strong><span>માતાજીની મહિમા અને પ્રસંગો</span></span><b class="home-card-arrow">↗</b>
+        <a class="reference-card" href="#stories">
+          <span class="reference-card-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4.5A3.5 3.5 0 0 1 7.5 1H20v19H7.5A3.5 3.5 0 0 0 4 23zM4 4.5v15A3.5 3.5 0 0 1 7.5 16H20M8 6h8m-8 4h8"/></svg></span>
+          <strong>ધાર્મિક કથા</strong>
         </a>
-      </div>
-      <a class="home-directory-contact" href="#contact">મંદિરનો સંપર્ક કરો <span>→</span></a>
+      </section>
     </section>
 
     <!-- ધામનો પરિચય -->
@@ -1709,12 +1725,11 @@ body{background:var(--ui-cream)!important;color:var(--ui-ink)!important}
     <p id="lightboxCaption"></p>
   </dialog>
 
-  <nav class="mobile-bottom-nav" aria-label="મોબાઇલ મેનૂ">
-    <a href="#home" class="is-active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><small>હોમ</small></a>
-    <a href="#gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="m21 15-5-5L5 21"/></svg><small>ગેલેરી</small></a>
+  <nav class="mobile-bottom-nav reference-bottom-nav" aria-label="ઝડપી મેનૂ">
+    <a href="#home" class="is-active"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m3 10 9-7 9 7v10a1 1 0 0 1-1 1h-5v-7H9v7H4a1 1 0 0 1-1-1z"/></svg><small>મુખ્ય પૃષ્ઠ</small></a>
+    <a href="#temple"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h18M5 20V10h14v10M3 10 12 3l9 7M9 20v-6h6v6"/></svg><small>મંદિર વિશે</small></a>
+    <a href="#bhajan"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-1 4-5 5-5 10a5 5 0 0 0 10 0c0-5-4-6-5-10Z"/></svg><small>ભક્તિ</small></a>
     <a href="#panchang"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="17" rx="2"/><path d="M16 2v4M8 2v4M3 9h18M8 13h2m4 0h2m-8 4h2m4 0h2"/></svg><small>પંચાંગ</small></a>
-    <a href="#map"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.5"/></svg><small>મેપ</small></a>
-    <a href="#sections"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h6v6H4zM14 5h6v6h-6zM4 15h6v6H4zM14 15h6v6h-6z"/></svg><small>વધુ</small></a>
   </nav>
 
   <footer class="site-footer">
