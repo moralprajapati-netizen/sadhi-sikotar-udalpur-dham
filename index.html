@@ -1543,6 +1543,51 @@ body{background:var(--dham-ivory)!important;color:var(--dham-ink)!important}
 }
 </style>
 
+
+<style id="dham-reference-visibility-icons-fix">
+/* Fix legacy #sections rules colliding with the reference layout */
+#sections.reference-sections{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:16px!important;margin:22px auto 0!important;padding:0!important;background:transparent!important;color:#3d2c26!important}
+#sections.reference-sections .reference-card{display:flex!important;visibility:visible!important;opacity:1!important;overflow:visible!important;min-height:180px!important;padding:14px 10px!important;background:linear-gradient(180deg,#fffefa 0%,#fff3dc 100%)!important;border:1.5px solid #d8b66d!important;border-radius:20px!important}
+.reference-header .header-inner{justify-content:space-between!important;min-height:78px!important}
+.reference-brand{display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:row!important;align-items:center!important}
+.reference-brand .brand-text{display:flex!important;visibility:visible!important;opacity:1!important;flex-direction:column!important;align-items:flex-start!important;gap:2px!important}
+.reference-brand .brand-text strong{display:block!important;visibility:visible!important;opacity:1!important;color:#84202d!important;font-size:clamp(1.05rem,3.8vw,1.8rem)!important;line-height:1.3!important;text-shadow:none!important}
+.reference-brand .brand-text>span{display:block!important;visibility:visible!important;opacity:1!important;color:#8a6935!important;font-size:clamp(.78rem,2.7vw,1.02rem)!important;line-height:1.35!important}
+.reference-hero{isolation:isolate!important}
+.reference-hero-image{z-index:0!important}
+.reference-hero-copy{position:relative!important;z-index:4!important;display:flex!important;visibility:visible!important;opacity:1!important;min-width:0!important;background:rgba(255,253,247,.94)!important;border-left:1px solid rgba(201,155,69,.45)!important;border-right:1px solid rgba(201,155,69,.45)!important}
+.reference-hero-copy .reference-jay,.reference-hero-copy h1,.reference-hero-copy .reference-flourish,.reference-hero-copy p{display:block!important;visibility:visible!important;opacity:1!important}
+.reference-hero-copy h1{color:#84202d!important;font-size:clamp(1.25rem,4vw,2.35rem)!important;line-height:1.4!important;font-weight:950!important;text-shadow:none!important;overflow:visible!important}
+.reference-hero-copy p{color:#805b32!important;font-size:clamp(.9rem,2.8vw,1.2rem)!important;line-height:1.5!important}
+.reference-card-photo{display:grid!important;place-items:center!important;visibility:visible!important;opacity:1!important;width:min(100%,150px)!important;aspect-ratio:1/1!important;height:auto!important;min-height:0!important;overflow:hidden!important;padding:5px!important;border:2px solid #c99b45!important;border-radius:48% 48% 18px 18px!important;background:radial-gradient(circle,#fff 15%,#f2dfbd 100%)!important;box-shadow:0 4px 12px rgba(80,45,24,.13)!important}
+.reference-card-photo img{display:block!important;visibility:visible!important;opacity:1!important;width:100%!important;height:100%!important;object-fit:cover!important;border-radius:44% 44% 12px 12px!important}
+#sections.reference-sections .reference-card strong{display:block!important;visibility:visible!important;opacity:1!important;color:#84202d!important;font-size:clamp(.84rem,2.7vw,1.08rem)!important;line-height:1.4!important;text-align:center!important}
+.reference-menu-toggle{display:flex!important;visibility:visible!important;opacity:1!important;flex:0 0 46px!important;width:46px!important;height:44px!important;padding:9px!important;border:1.5px solid #c99b45!important;background:linear-gradient(145deg,#84202d,#5e1420)!important}
+.reference-menu-toggle span{display:block!important;width:24px!important;height:2.5px!important;background:#fff3dc!important;border-radius:3px!important}
+.reference-main-nav{z-index:1001!important}
+.reference-main-nav.open{display:flex!important;visibility:visible!important;opacity:1!important}
+.reference-main-nav a,.reference-main-nav summary{color:#84202d!important}
+.reference-main-nav .header-sections-dropdown{background:#fffaf0!important}
+.reference-main-nav .header-sections-dropdown a{color:#5e3428!important}
+.mobile-bottom-nav.reference-bottom-nav{background:linear-gradient(110deg,#5e1420,#84202d 50%,#5e1420)!important;border:2px solid #c99b45!important}
+.mobile-bottom-nav.reference-bottom-nav a{color:#fff3dc!important}
+.mobile-bottom-nav.reference-bottom-nav a svg{display:block!important;width:25px!important;height:25px!important;color:#f1ce7b!important;stroke:#f1ce7b!important;stroke-width:2!important}
+.mobile-bottom-nav.reference-bottom-nav a small{display:block!important;color:#fff3dc!important;font-weight:900!important}
+.mobile-bottom-nav.reference-bottom-nav a.is-active{background:rgba(255,218,128,.15)!important;color:#ffdf8a!important}
+@media(max-width:700px){
+ #sections.reference-sections{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:14px!important}
+ #sections.reference-sections .reference-card{min-height:148px!important;padding:9px 7px!important;border-radius:16px!important}
+ .reference-card-photo{width:min(100%,112px)!important}
+ .reference-hero{grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important}
+ .reference-hero-image{height:clamp(120px,35vw,170px)!important;min-height:0!important}
+ .reference-hero-image img{height:100%!important;min-height:0!important;object-fit:contain!important}
+ .reference-hero-copy{grid-column:1/-1!important;grid-row:2!important;padding:10px 8px 14px!important;border:0!important;border-top:1px solid #e4c98f!important;background:linear-gradient(180deg,#fffdf7,#fff3dc)!important}
+ .reference-hero-copy h1{font-size:clamp(1.18rem,5vw,1.55rem)!important}
+ .reference-brand .brand-text strong{font-size:clamp(.98rem,4.2vw,1.18rem)!important}
+}
+@media(max-width:360px){#sections.reference-sections .reference-card{min-height:136px!important}.reference-card-photo{width:94px!important}}
+</style>
+
 </head>
 
 <body>
