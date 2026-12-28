@@ -1471,6 +1471,78 @@ main>.section a:not(.btn):not(.map-open-link){color:#7d1d2b}
 @media(max-width:360px){.reference-sections{gap:9px!important}.reference-card{padding:7px 5px 9px!important}.reference-card-photo{width:min(100%,125px)!important}}
 @media(prefers-reduced-motion:reduce){.reference-card,.reference-card-photo img{transition:none!important}}
 </style>
+
+<style id="dham-mobile-photo-button-design-v2">
+/* One coherent temple-inspired header, banner and photo-button system */
+:root{--dham-ivory:#fff9ec;--dham-paper:#fffdf7;--dham-maroon:#84202d;--dham-deep:#5e1420;--dham-gold:#c99b45;--dham-ink:#3d2c26;--dham-muted:#75645b}
+html{scroll-padding-top:88px}
+body{background:var(--dham-ivory)!important;color:var(--dham-ink)!important}
+.site-header.reference-header{background:linear-gradient(180deg,#fffdf7 0%,#f7ebd4 100%)!important;border-bottom:2px solid var(--dham-gold)!important;box-shadow:0 4px 18px rgba(67,35,23,.12)!important}
+.reference-header .header-inner{min-height:78px!important}
+.reference-temple-mark{width:62px!important;height:60px!important;color:var(--dham-gold)!important}
+.reference-brand .brand-text strong{color:var(--dham-maroon)!important;text-shadow:none!important;font-weight:950!important}
+.reference-brand .brand-text>span{color:#8a6935!important}
+.reference-menu-toggle{border:1px solid #d6b46d!important;border-radius:14px!important;background:linear-gradient(145deg,#8c2431,#641521)!important;box-shadow:0 4px 10px rgba(84,23,32,.2)!important;transition:transform .2s,box-shadow .2s!important}
+.reference-menu-toggle:active{transform:scale(.94)!important}
+.reference-menu-toggle span{background:#fff1cc!important}
+.reference-main-nav{background:#fffaf0!important;border:1px solid #e6d3ad!important;border-radius:0 0 16px 16px!important;box-shadow:0 12px 24px rgba(55,30,18,.13)!important}
+.reference-main-nav a,.reference-main-nav summary{color:var(--dham-maroon)!important;font-weight:800!important}
+.reference-main-nav a:hover,.reference-main-nav summary:hover{background:#f5e8ce!important}
+.reference-home{width:min(1160px,calc(100% - 28px))!important;margin:20px auto 34px!important}
+.reference-hero{position:relative!important;grid-template-columns:minmax(0,1fr) minmax(0,1.12fr) minmax(0,1fr)!important;min-height:300px!important;overflow:hidden!important;border:2px solid #d7ad59!important;border-radius:25px!important;background:radial-gradient(ellipse at center,#fffefa 0%,#fff5df 58%,#efdfbd 100%)!important;box-shadow:0 12px 30px rgba(81,43,23,.13),inset 0 0 0 5px rgba(255,255,255,.55)!important}
+.reference-hero:before{inset:8px!important;border:1px solid rgba(184,137,55,.55)!important;border-radius:18px!important}
+.reference-hero-image{display:flex!important;align-items:center!important;justify-content:center!important;min-width:0!important;padding:18px 10px!important;background:transparent!important}
+.reference-hero-image img{width:100%!important;height:250px!important;min-height:0!important;object-fit:contain!important;filter:drop-shadow(0 8px 8px rgba(54,27,17,.16))!important}
+.reference-hero-copy{display:flex!important;align-items:center!important;justify-content:center!important;gap:8px!important;padding:18px 6px!important;color:var(--dham-maroon)!important;text-align:center!important}
+.reference-jay{color:#a37a35!important;font-weight:950!important;letter-spacing:.08em!important}
+.reference-hero-copy h1{color:var(--dham-maroon)!important;font-size:clamp(1.55rem,3vw,2.55rem)!important;line-height:1.35!important;text-shadow:0 1px #fff!important}
+.reference-flourish{color:#c49a4b!important}
+.reference-hero-copy p{color:#805b32!important;font-weight:900!important}
+.reference-sections{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:18px!important;margin:24px auto 0!important}
+.reference-card{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:flex-start!important;gap:10px!important;min-width:0!important;min-height:190px!important;padding:15px 10px 14px!important;border:1px solid #e0c58f!important;border-radius:20px!important;background:linear-gradient(180deg,#fffefa 0%,#fff4dd 100%)!important;color:var(--dham-maroon)!important;text-decoration:none!important;box-shadow:0 7px 18px rgba(70,38,21,.09),inset 0 0 0 3px rgba(255,255,255,.75)!important;transition:transform .22s,box-shadow .22s,border-color .22s!important}
+.reference-card:hover,.reference-card:focus-visible{transform:translateY(-4px)!important;border-color:#bd8b36!important;box-shadow:0 13px 25px rgba(70,38,21,.15)!important;outline:none!important}
+.reference-card-photo{display:grid!important;place-items:center!important;width:min(100%,150px)!important;aspect-ratio:1/1!important;height:auto!important;overflow:hidden!important;padding:5px!important;border:2px solid #d7ad59!important;border-radius:48% 48% 18px 18px!important;background:radial-gradient(circle,#fff 20%,#f4e4c4 100%)!important;box-shadow:0 4px 12px rgba(80,45,24,.12)!important}
+.reference-card-photo img{width:100%!important;height:100%!important;object-fit:cover!important;border-radius:44% 44% 13px 13px!important;transition:transform .35s!important}
+.reference-card:hover .reference-card-photo img{transform:scale(1.07)!important}
+.reference-card strong{display:block!important;color:var(--dham-maroon)!important;font-size:1.02rem!important;font-weight:950!important;line-height:1.4!important;text-align:center!important}
+.reference-bottom-nav{background:linear-gradient(100deg,#6a1422,#922b38,#6a1422)!important;border:1px solid #dfb95f!important;box-shadow:0 5px 20px rgba(42,8,14,.25)!important}
+.reference-bottom-nav a{color:#fff3d4!important}
+.reference-bottom-nav a.is-active{color:#ffe18a!important;background:rgba(255,255,255,.12)!important}
+@media(max-width:700px){
+ body{padding-bottom:84px!important}
+ .reference-header .header-inner{min-height:68px!important;width:calc(100% - 18px)!important}
+ .reference-temple-mark{width:44px!important;height:44px!important;flex-basis:44px!important}
+ .reference-brand{gap:7px!important}
+ .reference-brand .brand-text strong{font-size:1.04rem!important}
+ .reference-brand .brand-text>span{font-size:.76rem!important}
+ .reference-menu-toggle{width:43px!important;height:41px!important}
+ .reference-home{width:calc(100% - 16px)!important;margin:10px auto 22px!important}
+ .reference-hero{grid-template-columns:1fr 1fr!important;grid-template-rows:auto auto!important;min-height:0!important;border-radius:18px!important;gap:0!important}
+ .reference-hero-image{min-height:0!important;height:clamp(128px,38vw,180px)!important;padding:10px 7px 3px!important}
+ .reference-hero-image img{height:100%!important;min-height:0!important;max-height:170px!important;object-fit:contain!important}
+ .reference-hero-temple{grid-column:1!important;grid-row:1!important}
+ .reference-hero-mataji{grid-column:2!important;grid-row:1!important}
+ .reference-hero-copy{grid-column:1/-1!important;grid-row:2!important;padding:4px 8px 14px!important;gap:3px!important}
+ .reference-jay{font-size:.88rem!important}
+ .reference-hero-copy h1{font-size:clamp(1.15rem,5.1vw,1.55rem)!important}
+ .reference-flourish{font-size:.72rem!important}
+ .reference-hero-copy p{font-size:.9rem!important;margin:0!important}
+ .reference-sections{grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:10px!important;margin-top:14px!important}
+ .reference-card{min-height:145px!important;padding:10px 7px 11px!important;gap:7px!important;border-radius:16px!important}
+ .reference-card-photo{width:min(100%,112px)!important;padding:4px!important;border-radius:48% 48% 15px 15px!important}
+ .reference-card strong{font-size:clamp(.76rem,3.2vw,.91rem)!important;line-height:1.35!important}
+ .reference-bottom-nav{width:calc(100vw - 14px)!important;min-height:62px!important;left:7px!important;right:7px!important;bottom:6px!important}
+}
+@media(max-width:360px){
+ .reference-card{min-height:132px!important}
+ .reference-card-photo{width:92px!important}
+ .reference-card strong{font-size:.73rem!important}
+}
+@media(prefers-reduced-motion:reduce){
+ .reference-card,.reference-card-photo img,.reference-menu-toggle{transition:none!important}
+}
+</style>
+
 </head>
 
 <body>
