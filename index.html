@@ -1402,6 +1402,60 @@ body{background:#fffaf0!important;color:var(--ref-ink)!important;padding-bottom:
 }
 @media(max-width:360px){.reference-hero{min-height:168px!important}.reference-hero-image,.reference-hero-image img{min-height:168px!important}.reference-jay{font-size:.84rem!important}.reference-hero-copy h1{font-size:.83rem!important}.reference-flourish{font-size:.56rem!important}.reference-card{min-height:102px!important}.reference-card strong{font-size:.63rem!important}}
 @media(prefers-reduced-motion:reduce){.reference-card{transition:none!important}}
+
+/* Unified light theme: prevent legacy dark styles from mixing with the reference layout. */
+:root{--maroon:#84202d;--deep-maroon:#6b1725;--gold:#c69a48;--gold-light:#f3dfb2;--cream:#fff8e9;--white:#fffefa;--text:#382b26;--muted:#75665d;--surface:#fffdf8;--line:#eadfc9}
+html,body{background:#fffaf0!important;color:#382b26!important}
+body{font-family:'Noto Serif Gujarati',serif!important}
+main>.section{background:#fffdf8!important;color:#382b26!important}
+main>.section.section-alt{background:#fbf4e7!important;color:#382b26!important}
+main>.section.contact{background:#fbf4e7!important;color:#382b26!important}
+main>.section .container{color:#382b26!important}
+.section-heading .section-kicker{color:#9a7134!important}
+.section-heading h2,.section-heading h3{color:#7d1d2b!important;text-shadow:none!important}
+.section-heading>p{color:#6e625a!important}
+main>.section p,main>.section li,main>.section label{color:#51443d}
+main>.section a:not(.btn):not(.map-open-link){color:#7d1d2b}
+.section-content,.temple-intro,.panchang-live-card,.panchang-calendar-card,.map-screen-card,.contact .section-content{background:#fffefa!important;color:#382b26!important;border:1px solid #e8d9bc!important;border-radius:16px!important;box-shadow:0 5px 18px rgba(75,45,25,.07)!important}
+.contact .section-heading h2,.contact .section-kicker,.contact .section-heading>p,.contact .section-content{color:#382b26!important}
+.contact .section-content .content-loading{color:#51443d!important;background:#fbf4e7!important}
+.live-bhajan-card,.dynamic-content-card,.gallery-dynamic-card,.gallery-card{background:#fffefa!important;color:#382b26!important;border:1px solid #e8d9bc!important;box-shadow:0 5px 18px rgba(75,45,25,.07)!important}
+.live-bhajan-card h3,.dynamic-content-card h3,.gallery-dynamic-card p,.gallery-card>span{color:#7d1d2b!important}
+.live-bhajan-card p,.dynamic-content-card p,.gallery-dynamic-card p,.content-date,.content-location{color:#51443d!important}
+.content-loading,.empty-content{background:#fbf4e7!important;color:#51443d!important;border-left-color:#c69a48!important}
+.panchang-summary-grid article,.panchang-sun-grid div,.choghadiya-columns section,.calendar-day{background:#fffefa!important;color:#382b26!important;border-color:#e8d9bc!important}
+.panchang-summary-grid span,.panchang-sun-grid span,.panchang-location,.calendar-note{color:#6e625a!important}
+.panchang-summary-grid strong,.panchang-sun-grid strong,.choghadiya-columns h4,.choghadiya-row{color:#7d1d2b!important}
+.calendar-weekdays div,.calendar-day.weekday{background:#84202d!important;color:#fff8e9!important}
+.calendar-controls button,.calendar-day.selected,.calendar-date.selected{background:#84202d!important;color:#fff8e9!important}
+.calendar-day small,.calendar-day .calendar-event{color:#7d1d2b!important}
+.btn-secondary{background:#84202d!important;color:#fff8e9!important;border-color:#c69a48!important}
+.site-footer{background:#f5ead5!important;color:#51443d!important;border-top:2px solid #c69a48!important}
+.site-footer p,.site-footer .footer-brand{color:#51443d!important}
+.site-footer .footer-brand{color:#7d1d2b!important}
+.social-media-heading{color:#7d1d2b!important}
+.social-media-heading:before,.social-media-heading:after{background:linear-gradient(90deg,transparent,#c69a48)!important}
+.social-media-link{background:#fffefa!important;color:#7d1d2b!important;border:1px solid #dfc58e!important;box-shadow:0 3px 10px rgba(75,45,25,.07)!important}
+.social-media-link.youtube svg{color:#d92727!important}.social-media-link.instagram svg{color:#bd477d!important}.social-media-link.facebook svg{color:#2866a5!important}
+.site-footer .footer-admin-link a{color:#7d1d2b!important;border-color:#c69a48!important}
+.reference-header .header-inner,.reference-brand,.reference-brand .brand-text{min-width:0}
+.reference-brand .brand-text strong{color:#84202d!important}
+.reference-brand .brand-text>span{color:#8b6a36!important}
+.reference-main-nav{color:#6b1725!important}
+.reference-main-nav a,.reference-main-nav summary,.reference-main-nav .header-sections-dropdown a{color:#76202d!important}
+.reference-main-nav a:hover,.reference-main-nav summary:hover{color:#76202d!important;background:#f8ecd5!important}
+.reference-hero-copy{color:#84202d!important}
+.reference-hero-copy h1,.reference-hero-copy p,.reference-jay{ text-shadow:none!important}
+.reference-card,.reference-card strong{color:#84202d!important}
+@media(max-width:600px){
+ main>.section{padding:48px 0!important}
+ .section-heading{margin-bottom:25px!important;padding-inline:4px}
+ .section-heading h2{font-size:1.55rem!important;line-height:1.45!important}
+ .section-heading>p{font-size:.92rem!important;line-height:1.7!important}
+ .section-content,.temple-intro,.panchang-live-card,.panchang-calendar-card{padding:14px!important}
+ .site-footer{padding:28px 0 100px!important}
+}
+
 </style>
 </head>
 
